@@ -1,0 +1,6 @@
+studi,ukuran,bpp,huruf,psnr_studi,psnr_rerata,psnr_sb
+Prayogo et al.,512x512,0.031,246,71.02-71.06,71.09,0.08
+Prayogo et al.,512x512,0.153,1246,64.05-64.12,64.06,0.04
+Haris et al. (Lena),256x256,0.127,1036,64.87,64.89,0.06
+"Haris et al. (Baboon, Peppers)",512x512,0.032,256,70.79-70.81,70.95,0.07
+Haris et al. (Cameraman),1024x768,0.011,82,75.63,75.76,0.19
